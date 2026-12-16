@@ -1,0 +1,9 @@
+{"disclaimer":"Independent prototype. All figures are mock.",
+"facts":{
+"what":["F1","Digital gold lets you buy small amounts of gold online; the provider vaults the matching metal."],
+"minimum":["F2","The minimum purchase is Rs 10 (mock)."],
+"fees":["F3","There is a 3% buy-sell spread and 3% GST on purchases (mock)."],
+"risk":["F4","Gold prices can fall, so you can lose money. Returns are not guaranteed."],
+"storage":["F5","Vault storage is free for 5 years (mock)."],
+"onboarding":["F6","Simulated steps: consent, mock KYC, then a mock first purchase."]},
+"competitor":"Against other digital gold apps I only have our mock facts. Their fees, spread and storage terms are unknown to me, so please check their official pages."}
